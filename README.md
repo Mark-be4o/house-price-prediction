@@ -72,6 +72,10 @@ jupyter notebook
 - Tune Ridge and Lasso with cross-validation (`RidgeCV`, `LassoCV`) over a wider alpha range.
 - Add gradient boosting (XGBoost, LightGBM) and log-transform the skewed target.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
